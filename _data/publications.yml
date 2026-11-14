@@ -24,11 +24,11 @@
   venue: "Information Systems (Elsevier), under review"
   year: 2026
   pdf: "https://arxiv.org/abs/2611.03927"
+  code: "https://github.com/tusKANNy/papers_reproducibility/tree/main/information-systems-vectorium-kannolo"
   tldr: >
-    Vectorium and kANNolo, two Rust libraries that split ANN search into a data layer (vectors, distances, 11 encoders
-    from float32 to sub-bit codes) and an indexing layer (HNSW, IVF and two-stage indexes) generic over dense, sparse and
-    multi-vector data, with no run-time cost for the modularity. They give the best memory–throughput trade-off on dense data in 9 of
-    12 settings, and the systems built on Vectorium lead on all sparse collections.
+    Introduces Vectorium and kANNolo, two Rust libraries that factorize vector search into independent, modular components
+    (vectors, distances, quantizers and indexes), offering a unified framework for dense, sparse and multivector retrieval
+    at state-of-the-art performance.
   selected: true
 
 # --- Conference paper ---
@@ -37,6 +37,8 @@
   venue: "ACM International Conference on Information and Knowledge Management (CIKM)"
   year: 2026
   pdf: "https://arxiv.org/abs/2610.37176"
+  doi: "10.1145/3799682.3840116"
+  code: "https://github.com/tusKANNy/papers_reproducibility/tree/main/cikm2026"
   tldr: >
     Losslessly compresses HNSW neighbor lists: node reordering makes them gap-encodable, and SIMD Stream VByte decodes them on the fly. Up to 52.7% less edge storage with no latency overhead, and 44.3% smaller graphs in production at eBay.
   selected: true
@@ -45,6 +47,7 @@
   authors: "Silvio Martinico, Franco Maria Nardini, Cosimo Rulli, and Rossano Venturini"
   venue: "International Conference on Similarity Search and Applications (SISAP)"
   year: 2026
+  pdf: "https://tuskanny.com/papers/kANNolo-Seismic-SISAP2026.pdf"
   doi: "10.1007/978-3-032-42224-8_36"
   tldr: >
     Our two entries to Task 3 (Learned Sparse Retrieval) of the SISAP 2026 Indexing Challenge, which placed first and second: a two-stage HNSW graph over pruned vectors built with kANNolo, and a Seismic-Wave inverted index + kNN graph, both on top of Vectorium.

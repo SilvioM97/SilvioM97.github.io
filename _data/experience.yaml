@@ -31,13 +31,27 @@ education:
     thesis: "https://drive.google.com/file/d/1dQqOjyA4QAJGRgEk5PIQ_rYHX21DRhra/view"
 
 work:
+  - title: "Visiting Researcher"
+    institution: "University of Ioannina"
+    institution_url: "https://www.cs.uoi.gr/"
+    location: "Ioannina, Greece"
+    period: "11/2026 - Present"
+    description: >
+      Research visit hosted by Prof. Nikos Mamoulis.
+
+  - title: "Research Fellow"
+    institution: "ISTI-CNR"
+    institution_url: "https://www.isti.cnr.it/"
+    location: "Pisa, Italy"
+    period: "November 2026 – Present"
+
   - title: "Research Engineer"
     institution: "Weaviate"
     institution_url: "https://weaviate.io/"
     location: "Remote"
-    period: "August 2026 – Present"
+    period: "August 2026 – November 2026"
     description: >
-      Developing and optimizing multivector retrieval systems (ColBERT-style) as part of the Applied Research team.
+      Developed and optimized multivector retrieval systems (ColBERT-style) as part of the Applied Research team.
 
   - title: "Founding Member & Core Maintainer"
     institution: "tusKANNy"
@@ -92,6 +106,9 @@ talks:
     date: "March 2025"
 
 awards:
+  - title: "Research Grant"
+    detail: "ISTI-CNR, Pisa, Italy"
+    date: "2026"
   - title: "Winner of the SISAP 2026 Indexing Challenge"
     detail: "Task 3 (Learned Sparse Retrieval)"
     date: "2026"

@@ -1,6 +1,21 @@
-# Newest first. Only the first 5 entries are shown on the home page,
+# Newest first. The home page shows the first 5 entries plus a faded 6th,
 # so older ones can simply be deleted.
 # Fields: date (YYYY-MM-DD), text (HTML allowed), link (optional)
+
+- date: 2026-11-04
+  text: "Moved to Ioannina, Greece, for a research visit with Prof. Nikos Mamoulis (University of Ioannina &amp; Archimedes, Athena RC)."
+  link: "https://www.cs.uoi.gr/~nikos/"
+
+- date: 2026-11-03
+  text: "Awarded a research grant at ISTI-CNR, and started as a Research Fellow."
+  link: "https://www.isti.cnr.it/"
+
+- date: 2026-11-02
+  text: "Concluded my time as a Research Engineer at Weaviate."
+
+- date: 2026-11-01
+  text: "Presented &ldquo;Green and Efficient Approximate Nearest Neighbors Search on a Raspberry Pi&rdquo; at GreenAI @ CIKM 2026."
+  link: "https://sites.google.com/uniroma1.it/green-ai-workshop/editions/cikm-2026"
 
 - date: 2026-10-01
   text: "Won the SISAP 2026 Indexing Challenge (Task 3, Learned Sparse Retrieval), presented our paper and attended the conference."

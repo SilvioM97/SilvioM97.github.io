@@ -1,5 +1,5 @@
 name: "Silvio Martinico"
-role: "Research Engineer @ Weaviate | PhD Researcher @ UniPi & ISTI-CNR"
+role: "Research Fellow @ ISTI-CNR | PhD Researcher @ UniPi"
 email: "silvio.martinico@phd.unipi.it"
 address:
   street: "Largo Bruno Pontecorvo 3"
@@ -19,9 +19,9 @@ bio:
     I'm a computer scientist with a Math background. I work on making search faster and more scalable,
     one of the real bottlenecks in AI right now.
   - >
-    I'm wrapping up a PhD focused on efficiency in Information Retrieval and Vector Search, and at the same time
-    working as a Research Engineer at <a class="underline hover:no-underline text-sky-700" href="https://weaviate.io/" target="_blank" rel="noopener">Weaviate</a>,
-    because I wanted my work tested against problems that only show up at production scale.
+    I'm a Research Fellow at <a class="underline hover:no-underline text-sky-700" href="https://www.isti.cnr.it/" target="_blank" rel="noopener">ISTI-CNR</a>,
+    wrapping up a PhD focused on efficiency in Information Retrieval and Vector Search. Alongside academic research, I have
+    industry experience and ongoing collaborations with companies on real-world retrieval systems.
   - >
     During my PhD I co-founded <a class="underline hover:no-underline text-sky-700" href="https://tuskanny.com" target="_blank" rel="noopener">tusKANNy</a>,
     a research group built around one goal: making vector search efficient, and shipping the fastest open source
