@@ -10,3 +10,4 @@
   transition: background-color .15s, border-color .15s;
 }
 .btn:hover { background: #f1f5f9; border-color: #94a3b8; color: #0f172a; }
+.btn-sm { gap: .25rem; padding: .125rem .5rem; font-size: .75rem; line-height: 1rem; }

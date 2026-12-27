@@ -5,7 +5,7 @@
 #  authors (req)
 #  venue (req)
 #  year
-#  pdf, doi, code, poster, slides, video, selected (bool)
+#  pdf, doi, code, poster, slides, video, selected (bool), home (bool: show on the home page)
 # If publications.show_selected_only: true in _config.yml,
 # only those with selected: true will be shown.
 
@@ -19,6 +19,14 @@
 #   code: "https://github.com/yourname/neural-symbolic"
 #   selected: true
 
+- title: "Faster Proximity Graph-based Search using Historical Information from Query Logs"
+  authors: "Silvio Martinico, Cristina Ioana Muntean, Franco Maria Nardini, Raffaele Perego, Guido Rocchietti, Cosimo Rulli, and Rossano Venturini"
+  venue: "European Conference on Information Retrieval (ECIR), to appear"
+  year: 2027
+  tldr: >
+    Speeds up HNSW search with a small auxiliary index of past queries and their precomputed results: similar past queries seed the beam search, and the beam width adapts to routing confidence. At the same Accuracy@10, it is up to 3.5x faster than HNSW on MS MARCO v1 with training queries as the log, and up to 7.6x faster on MS MARCO v2 with a real query log.
+  selected: true
+
 - title: "Modular and Efficient Approximate Nearest Neighbors Search with Vectorium and kANNolo"
   authors: "Silvio Martinico, Franco Maria Nardini, Cosimo Rulli, and Rossano Venturini"
   venue: "Information Systems (Elsevier), under review"
@@ -30,6 +38,7 @@
     (vectors, distances, quantizers and indexes), offering a unified framework for dense, sparse and multivector retrieval
     at state-of-the-art performance.
   selected: true
+  home: true
 
 # --- Conference paper ---
 - title: "Lossless Compression of Proximity Graph Indexes for Efficient Approximate Nearest Neighbors Search"
@@ -63,6 +72,7 @@
   tldr: >
     Introduces TACHIOM, a multivector retrieval system built on Token-Aware Clustering, hierarchical indexing and MaxSim-optimized Product Quantization. Clustering is up to 247x faster than k-means, and retrieval up to 9.8x faster than state-of-the-art systems.
   selected: true
+  home: true
 
 - title: "Multivector Reranking in the Era of Strong First-Stage Retrievers"
   authors: "Silvio Martinico, Franco Maria Nardini, Cosimo Rulli, and Rossano Venturini"
@@ -74,6 +84,7 @@
   tldr: >
     Replacing the token-level gathering phase of multivector retrieval with a learned sparse first stage gives a 24x+ speedup over state-of-the-art multivector systems.
   selected: true
+  home: true
 
 - title: "Efficient Approximate Nearest Neighbor Search on a Raspberry Pi"
   authors: "Silvio Martinico, Franco Maria Nardini, Cosimo Rulli, and Rossano Venturini"

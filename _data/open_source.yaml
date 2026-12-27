@@ -1,31 +1,55 @@
 - name: "TACHIOM"
   logo: "assets/img/logos/tachiom.webp"
+  role: "Creator & lead"
   description: >
     A state-of-the-art multivector retrieval system based on Token-Aware Clustering (TAC), hierarchical indexing,
     and late-interaction-optimized Product Quantization, written in Rust with Python bindings. It retrieves over
     600M ColBERTv2 embeddings (MS MARCO) in 10 ms on a single core. Built on top of kANNolo and Vectorium, and integrated into
     <a class="underline hover:no-underline text-sky-700" href="https://github.com/lightonai/pylate" target="_blank" rel="noopener">PyLate</a>.
   url: "https://github.com/TusKANNy/tachiom"
+  papers:
+    - label: "SIGIR 2026"
+      url: "https://arxiv.org/abs/2604.28142"
 
 - name: "kANNolo"
   logo: "assets/img/logos/kannolo.webp"
+  role: "Creator & lead"
   description: >
     A flexible Rust library combining state-of-the-art indexing techniques for both dense and sparse embeddings.
     Designed to make prototyping new ANN algorithms fast and ergonomic. Delivers 3×+ faster retrieval than hnswlib at
     equal accuracy and lower memory usage, and is integrated into
     <a class="underline hover:no-underline text-sky-700" href="https://github.com/terrier-org/pyterrier" target="_blank" rel="noopener">PyTerrier</a>.
   url: "https://github.com/TusKANNy/kannolo"
+  papers:
+    - label: "ECIR 2025"
+      url: "https://arxiv.org/abs/2501.06121"
+    - label: "arXiv preprint"
+      url: "https://arxiv.org/abs/2611.03927"
 
 - name: "Vectorium"
   logo: "assets/img/logos/vectorium.webp"
+  role: "Maintainer"
   description: >
     A Rust library for storing, accessing, and compressing dense, sparse, and multi-vector embedding datasets.
     Provides a unified dataset/encoder interface shared across all tusKANNy's indexing and search crates (kANNolo, TACHIOM and Seismic).
   url: "https://github.com/TusKANNy/vectorium"
+  papers:
+    - label: "arXiv preprint"
+      url: "https://arxiv.org/abs/2611.03927"
 
+# Compact entries, listed under "Other projects" (no logo)
 - name: "Awesome Multivector Retrieval"
-  logo: "assets/img/logos/awesome-multivector-retrieval.svg"
+  compact: true
+  role: "Creator & lead"
   description: >
-    The reference collection of papers, code, models, and datasets for the late-interaction multivector retrieval
-    community, covering ColBERT-style models, indexing techniques, software libraries, and benchmarks. 
+    A curated list of papers, software and resources on late-interaction retrieval, which I maintain with community
+    contributions from academia and industry.
   url: "https://github.com/TusKANNy/awesome-multivector-retrieval"
+
+- name: "tuskanny"
+  compact: true
+  role: "Creator"
+  description: >
+    A single Python package for tusKANNy's Rust engines (kANNolo, Seismic, TACHIOM), with a shared API and composable
+    two-stage pipelines.
+  url: "https://github.com/TusKANNy/tuskanny"

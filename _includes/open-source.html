@@ -1,10 +1,13 @@
 {% assign projects = site.data.open_source | default: [] %}
+{% assign main_projects = projects | where_exp: "p", "p.compact != true" %}
+{% assign other_projects = projects | where: "compact", true %}
 
 {% if projects.size > 0 %}
 <section id="open-source" class="mt-10">
-  <h2 class="text-xl font-semibold mb-4">Open Source Projects</h2>
-  <div class="grid gap-4 md:grid-cols-2">
-    {% for project in projects %}
+  <h2 class="text-xl font-semibold mb-2">Software</h2>
+  <p class="text-slate-600 mb-4">Rust libraries I develop and actively maintain.</p>
+  <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+    {% for project in main_projects %}
     <div class="bg-slate-50 rounded-2xl p-4 flex flex-col">
       <div class="h-20 flex items-center">
         {% if project.logo %}
@@ -12,16 +15,36 @@
         {% endif %}
       </div>
       <div class="font-semibold mt-3">{{ project.name }}</div>
+      {% if project.role %}
+      <div class="text-slate-500 text-sm">{{ project.role }}</div>
+      {% endif %}
       <div class="text-slate-700 text-sm mt-1">{{ project.description }}</div>
       {% if project.url %}
-      <div class="flex flex-wrap gap-2 mt-auto pt-3">
+      <div class="flex flex-wrap items-center gap-2 mt-auto pt-3">
         <a class="btn" href="{{ project.url }}" target="_blank" rel="noopener">
           <i class="bi bi-github" aria-hidden="true"></i><span>GitHub</span>
         </a>
+        {% for paper in project.papers %}
+        <a class="btn btn-sm" href="{{ paper.url }}" target="_blank" rel="noopener">
+          <i class="bi bi-journal-text" aria-hidden="true"></i><span>{{ paper.label }}</span>
+        </a>
+        {% endfor %}
       </div>
       {% endif %}
     </div>
     {% endfor %}
   </div>
+
+  {% if other_projects.size > 0 %}
+  <h3 class="font-semibold mt-6 mb-2">Other projects</h3>
+  <ul class="space-y-2 text-sm text-slate-700">
+    {% for project in other_projects %}
+    <li>
+      <a class="font-medium underline hover:no-underline text-sky-700" href="{{ project.url }}" target="_blank" rel="noopener">{{ project.name }}</a>
+      <span class="text-slate-500">({{ project.role }})</span>: {{ project.description }}
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
 </section>
 {% endif %}

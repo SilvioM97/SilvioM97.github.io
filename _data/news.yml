@@ -2,7 +2,13 @@
 # so older ones can simply be deleted.
 # Fields: date (YYYY-MM-DD), text (HTML allowed), link (optional)
 
-- date: 2026-11-04
+- date: 2026-12-18
+  text: "Back in Pisa after my research visit in Ioannina."
+
+- date: 2026-12-07
+  text: "New paper &ldquo;Faster Proximity Graph-based Search using Historical Information from Query Logs&rdquo; accepted at ECIR 2027."
+
+- date: 2026-11-18
   text: "Moved to Ioannina, Greece, for a research visit with Prof. Nikos Mamoulis (University of Ioannina &amp; Archimedes, Athena RC)."
   link: "https://www.cs.uoi.gr/~nikos/"
 
