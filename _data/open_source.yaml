@@ -21,10 +21,10 @@
     <a class="underline hover:no-underline text-sky-700" href="https://github.com/terrier-org/pyterrier" target="_blank" rel="noopener">PyTerrier</a>.
   url: "https://github.com/TusKANNy/kannolo"
   papers:
-    - label: "ECIR 2025"
-      url: "https://arxiv.org/abs/2501.06121"
     - label: "arXiv preprint"
       url: "https://arxiv.org/abs/2611.03927"
+    - label: "ECIR 2025"
+      url: "https://arxiv.org/abs/2501.06121"
 
 - name: "Vectorium"
   logo: "assets/img/logos/vectorium.webp"

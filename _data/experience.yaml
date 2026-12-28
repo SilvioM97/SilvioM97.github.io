@@ -3,7 +3,7 @@ education:
     institution: "University of Pisa"
     institution_url: "https://di.unipi.it/"
     location: "Pisa, Italy"
-    period: "November 2023 – April 2027"
+    period: "November 2023 – 2027 (expected)"
     description: >
       Research on efficient algorithms and data structures for Information Retrieval and Approximate Nearest Neighbor (ANN) search, carried out at the ISTI-CNR HPC Lab. Focus on late-interaction / multi-vector retrieval, compression, and index design. Published at SIGIR, ECIR, and CIKM.
     thesis_title: "Advancements in Approximate Nearest Neighbors Search: Algorithmic Approaches for Efficient Indexing and Retrieval"
@@ -31,27 +31,11 @@ education:
     thesis: "https://drive.google.com/file/d/1dQqOjyA4QAJGRgEk5PIQ_rYHX21DRhra/view"
 
 work:
-  - title: "Visiting Researcher"
-    institution: "University of Ioannina"
-    institution_url: "https://www.cs.uoi.gr/"
-    location: "Ioannina, Greece"
-    period: "November 18 – December 18, 2026"
-    description: >
-      Research visit hosted by Prof. Nikos Mamoulis.
-
   - title: "Research Fellow"
     institution: "ISTI-CNR"
     institution_url: "https://www.isti.cnr.it/"
     location: "Pisa, Italy"
     period: "November 2026 – Present"
-
-  - title: "Research Engineer"
-    institution: "Weaviate"
-    institution_url: "https://weaviate.io/"
-    location: "Remote"
-    period: "August 2026 – November 2026"
-    description: >
-      Developed and optimized multivector retrieval systems (ColBERT-style) as part of the Applied Research team.
 
   - title: "Founding Member & Core Maintainer"
     institution: "tusKANNy"
@@ -61,17 +45,33 @@ work:
     description: >
       Lead developer of the group's open-source retrieval libraries. I take algorithms from paper to production, covering Rust implementation, benchmarking, API design, documentation, and releases.
 
+  - title: "Visiting Researcher"
+    institution: "University of Ioannina"
+    institution_url: "https://www.cs.uoi.gr/"
+    location: "Ioannina, Greece"
+    period: "November 2026 – December 2026"
+    description: >
+      Research visit hosted by Prof. Nikos Mamoulis.
+
+  - title: "Research Engineer"
+    institution: "Weaviate"
+    institution_url: "https://weaviate.io/"
+    location: "Remote"
+    period: "August 2026 – November 2026"
+    description: >
+      Developed and optimized multivector retrieval systems (ColBERT-style) as part of the Applied Research team.
+
   - title: "Research Associate"
     institution: "ISTI-CNR"
     institution_url: "https://www.isti.cnr.it/"
     location: "Pisa, Italy"
-    period: "November 2023 – Present"
+    period: "November 2023 – November 2026"
 
   - title: "Visiting Researcher"
     institution: "University of Tokyo"
     institution_url: "https://www.u-tokyo.ac.jp/ja/index.html"
     location: "Tokyo, Japan"
-    period: "02/2025 - 03/2025"
+    period: "February 2025 – March 2025"
     description: >
       Research on oblivious data structures applied to Nearest Neighbors search.
 
@@ -79,7 +79,7 @@ work:
     institution: "University of Pisa"
     institution_url: "https://di.unipi.it/"
     location: "Pisa, Italy"
-    period: "03/2024 - 06/2024"
+    period: "March 2024 – June 2024"
     description: >
       Tutor for the Algorithms and Data Structures course within the M.Sc. program in Data Science.
 
@@ -87,7 +87,7 @@ work:
     institution: "ISTI-CNR"
     institution_url: "https://www.isti.cnr.it/"
     location: "Pisa, Italy"
-    period: "02/2023 - 08/2023"
+    period: "February 2023 – August 2023"
     description: >
       Developed efficient and scalable vector search algorithms.
 
